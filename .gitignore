@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.cursorrules
+cursorrules/
+*.db
+backups/*
+exports/*
+reports_output/*
+!backups/.gitkeep
+!exports/.gitkeep
+!reports_output/.gitkeep
