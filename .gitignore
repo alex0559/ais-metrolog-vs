@@ -7,6 +7,11 @@ venv/
 .env
 .cursorrules
 cursorrules/
+prompts/
+IMPLEMENTATION_PLAN.md
+code_artifact.md
+output/
+Приложение по метрологиии.pdf
 *.db
 backups/*
 exports/*
